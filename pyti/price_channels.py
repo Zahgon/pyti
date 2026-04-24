@@ -12,11 +12,7 @@ def upper_price_channel(data, period, upper_percent):
     Formula:
     upc = EMA(t) * (1 + upper_percent / 100)
     """
-    catch_errors.check_for_period_error(data, period)
-
-    emas = ema(data, period)
-    upper_channel = [val * (1+float(upper_percent)/100) for val in emas]
-    return upper_channel
+    pass
 
 
 def lower_price_channel(data, period, lower_percent):
@@ -26,8 +22,4 @@ def lower_price_channel(data, period, lower_percent):
     Formula:
     lpc = EMA(t) * (1 - lower_percent / 100)
     """
-    catch_errors.check_for_period_error(data, period)
-
-    emas = ema(data, period)
-    lower_channel = [val * (1-float(lower_percent)/100) for val in emas]
-    return lower_channel
+    pass
